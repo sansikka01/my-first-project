@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fafafa;
+}
+
+/* ── Header ── */
+header {
+    height: 230px;
+    background: url("images/gallery3.jpg") center/cover no-repeat;
+    text-align: center;
+    padding: 55px 20px;
+    position: relative;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+header h1,
+header p {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+header h1 {
+    font-size: 50px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* ── Breadcrumb ── */
+.breadcrumb {
+    padding: 12px 60px;
+    font-size: 14px;
+    color: #666;
+}
+
+.breadcrumb a {
+    color: #286b2c;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* ── Section title ── */
+h2 {
+    text-align: center;
+    margin: 10px 0 30px;
+    color: #194d2a;
+    font-size: 32px;
+}
+
+/* ── Gallery grid ── */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 10px 60px 60px;
+}
+
+/* ── Card ── */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ddd;
+    padding-bottom: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
+}
+
+.card h3 {
+    padding: 12px 12px 4px;
+    font-size: 16px;
+    color: #222;
+}
+
+.card p {
+    padding: 0 12px 10px;
+    color: green;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* ── Card buttons ── */
+.card-actions {
+    display: flex;
+    gap: 8px;
+    padding: 0 12px;
+}
+
+.card-actions button {
+    flex: 1;
+    padding: 10px 8px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.card-actions button:hover {
+    background: #286b2c;
+    color: white;
+    border-color: #286b2c;
+}
+
+.card-actions .order-btn {
+    background: #286b2c;
+    color: white;
+    border-color: #286b2c;
+}
+
+.card-actions .order-btn:hover {
+    background: #1a4d1e;
+}
+
+/* ── Footer ── */
+.site-footer {
+    background: #194d2a;
+    color: #ccc;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: #aee5a0;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: white;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1100px) {
+    .gallery { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px 20px 40px;
+    }
+    header h1 { font-size: 34px; }
+    .breadcrumb { padding: 10px 20px; }
+}
+
+@media (max-width: 480px) {
+    .gallery { grid-template-columns: 1fr; }
+}

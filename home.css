@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fff8f8;
+}
+
+/* ── Navbar ── */
+header {
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: white;
+    box-shadow: 0 2px 8px #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 20px;
+    color: #28551d;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    margin: 0 12px;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #ef4f86;
+}
+
+.btn {
+    background: #ef4f86;
+    color: white !important;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 13px !important;
+}
+
+.btn:hover {
+    background: #d63870 !important;
+    color: white !important;
+}
+
+/* ── Hero ── */
+.hero {
+    display: flex;
+    height: 620px;
+    align-items: center;
+    padding: 50px 80px;
+    background: #fcebed;
+}
+
+.text {
+    width: 50%;
+}
+
+.text h3 {
+    color: #e84c82;
+    font-size: 30px;
+    font-family: cursive;
+}
+
+.text h1 {
+    font-size: 52px;
+    color: #214d22;
+    margin: 25px 0;
+    line-height: 1.2;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.order {
+    display: inline-block;
+    margin-top: 35px;
+    background: #ef4f86;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.order:hover {
+    background: #d63870;
+}
+
+.image {
+    width: 50%;
+    padding-left: 40px;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    max-height: 480px;
+}
+
+/* ── Features bar ── */
+.features {
+    margin: -60px 80px 50px;
+    background: white;
+    padding: 35px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #eee;
+    position: relative;
+    z-index: 10;
+}
+
+.features div {
+    text-align: center;
+    width: 18%;
+    color: #214d22;
+}
+
+.features div:first-child {
+    font-size: 28px;
+}
+
+.features h3 {
+    margin: 8px 0 4px;
+    font-size: 15px;
+}
+
+.features p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* ── Specialties ── */
+.special {
+    text-align: center;
+    padding: 50px 20px 20px;
+}
+
+.special h1 {
+    font-size: 30px;
+    color: #214d22;
+}
+
+.special p {
+    font-size: 18px;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* ── Highlights ── */
+.highlights {
+    padding: 20px 80px 60px;
+}
+
+.highlights h2 {
+    font-size: 26px;
+    color: #214d22;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.hcard {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #ddd;
+    text-align: center;
+    padding-bottom: 15px;
+    transition: transform 0.2s;
+}
+
+.hcard:hover {
+    transform: translateY(-4px);
+}
+
+.hcard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.hcard h3 {
+    padding: 12px 10px 4px;
+    font-size: 16px;
+    color: #222;
+}
+
+.hcard p {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.hcard a {
+    display: inline-block;
+    background: #ef4f86;
+    color: white;
+    padding: 9px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.hcard a:hover {
+    background: #d63870;
+}
+
+/* ── Footer ── */
+.site-footer {
+    background: #214d22;
+    color: #ccc;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.site-footer a {
+    color: #aee5a0;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.site-footer a:hover {
+    color: white;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 30px;
+    }
+    .text, .image {
+        width: 100%;
+        padding: 0;
+    }
+    .image { margin-top: 25px; }
+    .features {
+        flex-wrap: wrap;
+        margin: 20px;
+    }
+    .features div { width: 45%; margin: 10px 0; }
+    .highlight-grid { grid-template-columns: repeat(2, 1fr); }
+    .highlights { padding: 20px 30px 40px; }
+}
